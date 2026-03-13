@@ -1,0 +1,7 @@
+function app() {
+  return(
+      <h1 className="text-3xl font-bold text-blue-500">Hallo Festival</h1>
+  )
+}
+
+export default app
